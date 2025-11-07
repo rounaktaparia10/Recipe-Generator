@@ -7,7 +7,7 @@ export default function Footer() {
             Turning simple ingredients into smart, delicious possibilities 🍳
           </p>
           <p className="text-xs text-slate-400">
-            Made with ❤️ by Souvik Mahanta
+            Made with ❤️ by Rounak Taparia
           </p>
         </div>
       </div>
